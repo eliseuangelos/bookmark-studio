@@ -1,0 +1,117 @@
+/* Componentes: formulários, camadas, diálogos */
+textarea {
+  padding:6px 10px;
+  width:100%;
+}
+[data-theme=dark] button.p {
+  color:#111C28;
+}
+.g {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:6px;
+}
+.g label {
+  display:flex;
+  flex-direction:column;
+  font-size:11px;
+  color:var(--tx2);
+  gap:2px;
+}
+.g input,.g select {
+  width:100%;
+}
+.ly {
+  display:flex;
+  gap:3px;
+  align-items:center;
+  padding:3px;
+  border:1px solid var(--bd);
+  border-radius:6px;
+  margin-bottom:4px;
+}
+.ly.s {
+  border-color:var(--ac);
+  background:var(--sf2);
+}
+.ly span {
+  flex:1;
+  overflow:hidden;
+  white-space:nowrap;
+  text-overflow:ellipsis;
+  cursor:pointer;
+  padding:0 4px;
+}
+.ly button {
+  min-height:28px;
+  padding:0 6px;
+}
+.mt {
+  font:11px "IBM Plex Mono",ui-monospace,monospace;
+  color:var(--tx2);
+}
+.ly input[type=checkbox] {
+  min-height:0;
+  width:16px;
+  padding:0;
+  flex:none;
+}
+.cr {
+  display:flex;
+  gap:3px;
+  align-items:center;
+}
+.cr input[type=color] {
+  width:40px;
+  flex:none;
+  padding:2px;
+}
+.cr input.mono {
+  min-width:0;
+  flex:1;
+  padding:0 6px;
+}
+.cr button {
+  padding:0 8px;
+}
+.al {
+  grid-column:1/-1;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:4px;
+}
+.al button {
+  padding:0 4px;
+  font-size:12px;
+}
+dialog {
+  background:var(--sf);
+  color:var(--tx);
+  border:1px solid var(--bd);
+  border-radius:10px;
+  max-width:520px;
+  width:94vw;
+}
+#pv svg {
+  width:100%;
+  height:auto;
+  border:1px solid var(--bd);
+  margin-top:8px;
+}
+dialog ul {
+  margin: 4px 0 8px;
+  padding-left: 18px;
+}
+.pal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  margin-top: 4px;
+}
+.chip {
+  width: 18px;
+  height: 18px;
+  min-height: 18px;
+  padding: 0;
+  border-radius: 4px;
+}

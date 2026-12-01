@@ -1,0 +1,5 @@
+/* Impressão / PDF A4 */
+#prt {
+  display:none;
+}
+@media print{body{display:block!important;height:auto!important}#root>:not(#prt){display:none!important}#prt{display:block}#prt svg{display:block;break-after:page}#prt svg:last-child{break-after:auto}}

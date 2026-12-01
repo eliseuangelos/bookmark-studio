@@ -1,0 +1,30 @@
+/* Design tokens EXECUTIVE DIGITAL (tema claro e escuro) */
+:root {
+  --bg:#F4F7FB;
+  --sf:#FFFFFF;
+  --sf2:#E9EFF5;
+  --tx:#162638;
+  --tx2:#526579;
+  --bd:#D5DEE8;
+  --pr:#1D4263;
+  --prh:#143048;
+  --ac:#2563EB;
+  --ac2:#0B7E82;
+  --stage:#CDD3DB;
+  --sh:0 1px 3px rgba(22,38,56,.15);
+  --ctl:36px;
+}
+[data-theme=dark] {
+  --bg:#111C28;
+  --sf:#1B2A3A;
+  --sf2:#24364A;
+  --tx:#EDF3F8;
+  --tx2:#B7C5D3;
+  --bd:#3A4D60;
+  --pr:#91B7D8;
+  --prh:#A9C8E3;
+  --ac:#83B4FF;
+  --ac2:#68CBC2;
+  --stage:#0D151E;
+  --sh:0 1px 3px rgba(0,0,0,.5);
+}

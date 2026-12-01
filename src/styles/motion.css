@@ -1,0 +1,5 @@
+/* Transições discretas (300 ms) e prefers-reduced-motion */
+.rd button,.rd input,.rd select,.rd textarea,.rd aside,.rd header,.rd .stage,.rd .ly {
+  transition:background-color .3s ease-in-out,color .3s ease-in-out,border-color .3s ease-in-out;
+}
+@media(prefers-reduced-motion:reduce){.rd *{transition:none!important}}

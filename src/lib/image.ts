@@ -1,0 +1,1 @@
+export const toPng=(h:string)=>new Promise<string>((ok)=>{const i=new Image(),k=/svg/.test(h.slice(0,16))?2:1;i.onload=()=>{const c=document.createElement('canvas');c.width=(i.naturalWidth||400)*k;c.height=(i.naturalHeight||400)*k;c.getContext('2d')!.drawImage(i,0,0,c.width,c.height);ok(c.toDataURL('image/png'))};i.onerror=()=>ok(h);i.src=h});
